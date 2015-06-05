@@ -1,6 +1,6 @@
 #Welcome to the 2015 Adventure Club Schedule!
 
-##Schedule of Planned or Tentatively Events  
+##Schedule of Planned or Tentatively Planned Events  
 6/6 - none (C&E take care of pets)  
 6/13 - Stub Stewart State Park camping and star viewing  
 6/20 - none  
@@ -14,3 +14,7 @@
 8/12 - Perseid Meteor shower  
 8/15 - none (C&E Anniversary trip)  
 8/22 - Camlann Harvest Festival  
+
+***
+
+![Adventure Club Google Calendar](https://www.google.com/calendar/embed?height=600&amp;wkst=2&amp;bgcolor=%23ffffff&amp;src=85lhg645k5lgmhc12ffh01ivl8%40group.calendar.google.com&amp;color=%23865A5A&amp;ctz=America%2FLos_Angeles)
