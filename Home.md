@@ -11,7 +11,7 @@
 **July**  
 7/4 - Brightenbush  
 7/11 - none  
-7/18 - PSAS liz / seadog nights  
+7/18 - PSAS Launch 12 / Seadog Nights  
 7/25 - none (Marc does Ragbrai) 
 
 **August**    
