@@ -1,19 +1,44 @@
 ##Welcome to the 2015 Adventure Club!
 
-###Schedule of Planned or Tentatively Planned Events  
+###Schedule of Planned or Tentatively Planned Events 
+
+**June**   
 6/6 - none (C&E take care of pets)  
 6/13 - Stub Stewart State Park camping and star viewing  
 6/20 - none  
 6/27 - NXRS/Camlann  
+
+**July**  
 7/4 - Brightenbush  
 7/11 - none  
 7/18 - PSAS liz / seadog nights  
-7/25 - none (Marc does Ragbrai)   
+7/25 - none (Marc does Ragbrai) 
+
+**August**    
 8/1 - WA Midsummer Ren Faire  
 8/8 - none  
 8/12 - Perseid Meteor shower  
 8/15 - none (C&E Anniversary trip)  
 8/22 - Camlann Harvest Festival  
+
+**September**  
+9/5 - Tortuga  
+9/12 - none   
+9/19 - Mount Hood  
+9/26 - Trout lake or Crater Lake  
+
+**October**  
+10/3 - none  
+10/10 - none  
+10/17 - none  
+10/24 - none  
+10/31 - Haloween  
+
+**November** 
+11/7 - none  
+11/14 - none  
+11/21 - none   
+
 
 ***
 
