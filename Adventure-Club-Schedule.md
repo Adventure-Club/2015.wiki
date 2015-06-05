@@ -1,0 +1,16 @@
+#Welcome to the 2015 Adventure Club Schedule!
+
+##Schedule of Planned or Tentatively Events
+6/6 - none (C&E take care of pets)
+6/13 - Stub Stewart State Park camping and star viewing
+6/20 - none
+6/27 - NXRS/Camlann
+7/4 - Brightenbush
+7/11 - none
+7/18 - PSAS liz / seadog nights
+7/25 - none (Marc does Ragbrai) 
+8/1 - WA Midsummer Ren Faire
+8/8 - none
+8/12 - Perseid Meteor shower
+8/15 - none (C&E Anniversary trip)
+8/22 - Camlann Harvest Festival
