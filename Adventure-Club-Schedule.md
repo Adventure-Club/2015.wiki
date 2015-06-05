@@ -17,8 +17,6 @@
 
 ***
 
-![](http://www.iblamar.org/_/rsrc/1379173999000/home/Google-Calendar-icon.png?height=200&width=200)
-
+[###Go to Calendar](https://www.google.com/calendar/embed?height=600&amp;wkst=2&amp;bgcolor=%23ffffff&amp;src=85lhg645k5lgmhc12ffh01ivl8%40group.calendar.google.com&amp;color=%23865A5A&amp;ctz=America%2FLos_Angeles)
 [![](http://www.iblamar.org/_/rsrc/1379173999000/home/Google-Calendar-icon.png?height=200&width=200)](https://www.google.com/calendar/embed?height=600&amp;wkst=2&amp;bgcolor=%23ffffff&amp;src=85lhg645k5lgmhc12ffh01ivl8%40group.calendar.google.com&amp;color=%23865A5A&amp;ctz=America%2FLos_Angeles)
 
-[Go to Calendar](https://www.google.com/calendar/embed?height=600&amp;wkst=2&amp;bgcolor=%23ffffff&amp;src=85lhg645k5lgmhc12ffh01ivl8%40group.calendar.google.com&amp;color=%23865A5A&amp;ctz=America%2FLos_Angeles)
