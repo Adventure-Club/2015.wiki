@@ -12,7 +12,7 @@
 7/4 - Brightenbush  
 7/11 - none  
 7/18 - PSAS Launch 12 / Seadog Nights  
-7/25 - none (Marc does Ragbrai) 
+7/25 - Canturbury Ren Fair (Marc does Ragbrai) 
 
 **August**    
 8/1 - WA Midsummer Ren Faire  
@@ -23,7 +23,7 @@
 
 **September**  
 9/5 - Tortuga  
-9/12 - none   
+9/12 - Shrewsbury Ren Faire  
 9/19 - Mount Hood  
 9/26 - Trout lake or Crater Lake  
 
