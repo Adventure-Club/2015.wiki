@@ -1,6 +1,6 @@
-#Welcome to the 2015 Adventure Club Schedule!
+##Welcome to the 2015 Adventure Club!
 
-##Schedule of Planned or Tentatively Planned Events  
+###Schedule of Planned or Tentatively Planned Events  
 6/6 - none (C&E take care of pets)  
 6/13 - Stub Stewart State Park camping and star viewing  
 6/20 - none  
@@ -17,5 +17,5 @@
 
 ***
 
-###[Go to the Adventure Club Google Calendar >>](https://www.google.com/calendar/embed?height=600&amp;wkst=2&amp;bgcolor=%23ffffff&amp;src=85lhg645k5lgmhc12ffh01ivl8%40group.calendar.google.com&amp;color=%23865A5A&amp;ctz=America%2FLos_Angeles)
+####[Go to the Adventure Club Google Calendar >>](https://www.google.com/calendar/embed?height=600&amp;wkst=2&amp;bgcolor=%23ffffff&amp;src=85lhg645k5lgmhc12ffh01ivl8%40group.calendar.google.com&amp;color=%23865A5A&amp;ctz=America%2FLos_Angeles)
 [![](http://www.iblamar.org/_/rsrc/1379173999000/home/Google-Calendar-icon.png?height=200&width=200)](https://www.google.com/calendar/embed?height=600&amp;wkst=2&amp;bgcolor=%23ffffff&amp;src=85lhg645k5lgmhc12ffh01ivl8%40group.calendar.google.com&amp;color=%23865A5A&amp;ctz=America%2FLos_Angeles)
