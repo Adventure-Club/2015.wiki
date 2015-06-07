@@ -13,6 +13,7 @@
 7/11 - none  
 7/18 - PSAS Launch 12 / Seadog Nights  
 7/25 - Canturbury Ren Fair (Marc does Ragbrai) 
+7/26 - Erica does OHS volunteer orientation- 9am – 3pm.
 
 **August**    
 8/1 - WA Midsummer Ren Faire  
